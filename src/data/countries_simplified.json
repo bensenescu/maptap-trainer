@@ -1,0 +1,880 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "iso2": "US",
+        "name": "United States",
+        "continent": "north_america"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -125,
+              24
+            ],
+            [
+              -66,
+              24
+            ],
+            [
+              -66,
+              49
+            ],
+            [
+              -125,
+              49
+            ],
+            [
+              -125,
+              24
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "iso2": "CA",
+        "name": "Canada",
+        "continent": "north_america"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -141,
+              42
+            ],
+            [
+              -52,
+              42
+            ],
+            [
+              -52,
+              70
+            ],
+            [
+              -141,
+              70
+            ],
+            [
+              -141,
+              42
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "iso2": "MX",
+        "name": "Mexico",
+        "continent": "north_america"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -117,
+              14
+            ],
+            [
+              -86,
+              14
+            ],
+            [
+              -86,
+              33
+            ],
+            [
+              -117,
+              33
+            ],
+            [
+              -117,
+              14
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "iso2": "BR",
+        "name": "Brazil",
+        "continent": "south_america"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -74,
+              -34
+            ],
+            [
+              -34,
+              -34
+            ],
+            [
+              -34,
+              5
+            ],
+            [
+              -74,
+              5
+            ],
+            [
+              -74,
+              -34
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "iso2": "AR",
+        "name": "Argentina",
+        "continent": "south_america"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -73,
+              -55
+            ],
+            [
+              -53,
+              -55
+            ],
+            [
+              -53,
+              -21
+            ],
+            [
+              -73,
+              -21
+            ],
+            [
+              -73,
+              -55
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "iso2": "CL",
+        "name": "Chile",
+        "continent": "south_america"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76,
+              -56
+            ],
+            [
+              -66,
+              -56
+            ],
+            [
+              -66,
+              -17
+            ],
+            [
+              -76,
+              -17
+            ],
+            [
+              -76,
+              -56
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "iso2": "PE",
+        "name": "Peru",
+        "continent": "south_america"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -82,
+              -19
+            ],
+            [
+              -68,
+              -19
+            ],
+            [
+              -68,
+              1
+            ],
+            [
+              -82,
+              1
+            ],
+            [
+              -82,
+              -19
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "iso2": "GB",
+        "name": "United Kingdom",
+        "continent": "europe"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -8,
+              49
+            ],
+            [
+              2,
+              49
+            ],
+            [
+              2,
+              59
+            ],
+            [
+              -8,
+              59
+            ],
+            [
+              -8,
+              49
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "iso2": "FR",
+        "name": "France",
+        "continent": "europe"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -5,
+              42
+            ],
+            [
+              8,
+              42
+            ],
+            [
+              8,
+              51
+            ],
+            [
+              -5,
+              51
+            ],
+            [
+              -5,
+              42
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "iso2": "DE",
+        "name": "Germany",
+        "continent": "europe"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              5,
+              47
+            ],
+            [
+              15,
+              47
+            ],
+            [
+              15,
+              55
+            ],
+            [
+              5,
+              55
+            ],
+            [
+              5,
+              47
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "iso2": "ES",
+        "name": "Spain",
+        "continent": "europe"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -9,
+              36
+            ],
+            [
+              3,
+              36
+            ],
+            [
+              3,
+              44
+            ],
+            [
+              -9,
+              44
+            ],
+            [
+              -9,
+              36
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "iso2": "IT",
+        "name": "Italy",
+        "continent": "europe"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              7,
+              37
+            ],
+            [
+              18,
+              37
+            ],
+            [
+              18,
+              47
+            ],
+            [
+              7,
+              47
+            ],
+            [
+              7,
+              37
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "iso2": "NG",
+        "name": "Nigeria",
+        "continent": "africa"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              2,
+              4
+            ],
+            [
+              15,
+              4
+            ],
+            [
+              15,
+              14
+            ],
+            [
+              2,
+              14
+            ],
+            [
+              2,
+              4
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "iso2": "EG",
+        "name": "Egypt",
+        "continent": "africa"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              24,
+              22
+            ],
+            [
+              36,
+              22
+            ],
+            [
+              36,
+              32
+            ],
+            [
+              24,
+              32
+            ],
+            [
+              24,
+              22
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "iso2": "ZA",
+        "name": "South Africa",
+        "continent": "africa"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              16,
+              -35
+            ],
+            [
+              33,
+              -35
+            ],
+            [
+              33,
+              -22
+            ],
+            [
+              16,
+              -22
+            ],
+            [
+              16,
+              -35
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "iso2": "KE",
+        "name": "Kenya",
+        "continent": "africa"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              33,
+              -5
+            ],
+            [
+              42,
+              -5
+            ],
+            [
+              42,
+              5
+            ],
+            [
+              33,
+              5
+            ],
+            [
+              33,
+              -5
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "iso2": "IN",
+        "name": "India",
+        "continent": "asia"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              68,
+              7
+            ],
+            [
+              89,
+              7
+            ],
+            [
+              89,
+              35
+            ],
+            [
+              68,
+              35
+            ],
+            [
+              68,
+              7
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "iso2": "CN",
+        "name": "China",
+        "continent": "asia"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73,
+              18
+            ],
+            [
+              135,
+              18
+            ],
+            [
+              135,
+              54
+            ],
+            [
+              73,
+              54
+            ],
+            [
+              73,
+              18
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "iso2": "JP",
+        "name": "Japan",
+        "continent": "asia"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              129,
+              31
+            ],
+            [
+              146,
+              31
+            ],
+            [
+              146,
+              45
+            ],
+            [
+              129,
+              45
+            ],
+            [
+              129,
+              31
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "iso2": "AU",
+        "name": "Australia",
+        "continent": "oceania"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              113,
+              -44
+            ],
+            [
+              154,
+              -44
+            ],
+            [
+              154,
+              -10
+            ],
+            [
+              113,
+              -10
+            ],
+            [
+              113,
+              -44
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "iso2": "NZ",
+        "name": "New Zealand",
+        "continent": "oceania"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              166,
+              -47
+            ],
+            [
+              179,
+              -47
+            ],
+            [
+              179,
+              -34
+            ],
+            [
+              166,
+              -34
+            ],
+            [
+              166,
+              -47
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "iso2": "RU",
+        "name": "Russia",
+        "continent": "europe"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              30,
+              42
+            ],
+            [
+              180,
+              42
+            ],
+            [
+              180,
+              75
+            ],
+            [
+              30,
+              75
+            ],
+            [
+              30,
+              42
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "iso2": "TR",
+        "name": "Turkey",
+        "continent": "europe"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              26,
+              36
+            ],
+            [
+              45,
+              36
+            ],
+            [
+              45,
+              42
+            ],
+            [
+              26,
+              42
+            ],
+            [
+              26,
+              36
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "iso2": "SA",
+        "name": "Saudi Arabia",
+        "continent": "asia"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              34,
+              16
+            ],
+            [
+              56,
+              16
+            ],
+            [
+              56,
+              32
+            ],
+            [
+              34,
+              32
+            ],
+            [
+              34,
+              16
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "iso2": "ID",
+        "name": "Indonesia",
+        "continent": "asia"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              95,
+              -11
+            ],
+            [
+              141,
+              -11
+            ],
+            [
+              141,
+              6
+            ],
+            [
+              95,
+              6
+            ],
+            [
+              95,
+              -11
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

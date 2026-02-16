@@ -1,0 +1,35 @@
+{
+  "caribbean": {
+    "label": "Caribbean",
+    "countriesIso2": [
+      "CU",
+      "DO",
+      "HT",
+      "JM"
+    ]
+  },
+  "balkans": {
+    "label": "Balkans",
+    "countriesIso2": [
+      "TR",
+      "GR",
+      "RO",
+      "BG"
+    ]
+  },
+  "north_america_core": {
+    "label": "North America Core",
+    "countriesIso2": [
+      "US",
+      "CA",
+      "MX"
+    ]
+  },
+  "southern_cone": {
+    "label": "Southern Cone",
+    "countriesIso2": [
+      "AR",
+      "CL"
+    ]
+  }
+}
